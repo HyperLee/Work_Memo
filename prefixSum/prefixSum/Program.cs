@@ -92,7 +92,7 @@ class Program
 
     /// <summary>
     /// 查詢包含兩端的 [left, right]，時間 O(1)。
-    /// 呼叫端須保證 0 &lt;= left &lt;= right &lt; 原始陣列長度。
+    /// 呼叫端須保證 0 <= left <= right < 原始陣列長度。
     /// </summary>
     private static long RangeSum(long[] prefixSums, int left, int right)
     {
