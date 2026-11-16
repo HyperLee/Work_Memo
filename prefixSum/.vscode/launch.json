@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "偵錯 prefixSum",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build prefixSum",
+      "program": "${workspaceFolder}/prefixSum/bin/Debug/net11.0/prefixSum.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/prefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}
