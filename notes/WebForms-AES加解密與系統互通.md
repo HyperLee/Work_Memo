@@ -23,6 +23,6 @@
 
 參考 [Microsoft 對 IV 使用的說明](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca5401)。
 
-## 原始紀錄
+## 歷史來源（GitHub · `b025bd8`）
 
-[TestEncrypt.aspx L18](../AES加密範例/TestEncrypt.aspx#L18) · [TestEncrypt.aspx.cs L31](../AES加密範例/TestEncrypt.aspx.cs#L31) · [TestEncrypt.aspx.cs L122](../AES加密範例/TestEncrypt.aspx.cs#L122) · [TestEncrypt.aspx.cs L138](../AES加密範例/TestEncrypt.aspx.cs#L138)
+[TestEncrypt.aspx L18](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/AES%E5%8A%A0%E5%AF%86%E7%AF%84%E4%BE%8B/TestEncrypt.aspx#L18) · [TestEncrypt.aspx.cs L31](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/AES%E5%8A%A0%E5%AF%86%E7%AF%84%E4%BE%8B/TestEncrypt.aspx.cs#L31) · [TestEncrypt.aspx.cs L122](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/AES%E5%8A%A0%E5%AF%86%E7%AF%84%E4%BE%8B/TestEncrypt.aspx.cs#L122) · [TestEncrypt.aspx.cs L138](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/AES%E5%8A%A0%E5%AF%86%E7%AF%84%E4%BE%8B/TestEncrypt.aspx.cs#L138)

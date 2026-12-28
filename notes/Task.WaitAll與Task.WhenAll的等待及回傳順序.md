@@ -7,14 +7,17 @@
 ## 同一批工作，兩種等待方法
 
 ```csharp
+static int DoWork(int id) => id * 1 + id * 2 + id * 3;
+
 Task<int>[] tasks = { Task.Run(() => DoWork(1)), Task.Run(() => DoWork(2)) };
 Task.WaitAll(tasks);
 int[] values = tasks.Select(t => t.Result).ToArray();
+Console.WriteLine(string.Join(",", values)); // 6,12
 ```
 
 原入口同步等待，成功通過後才讀 `Result`。若有工作失敗，`WaitAll` 會擲出 `AggregateException`，後面的結果輸出不會照常執行。
 
-在可使用 `await` 的方法裡，可將最後兩行改成下式，讓等待期間不占住呼叫端執行緒。
+在可使用 `await` 的方法裡，可將等待與取值的兩行改成下式，讓等待期間不占住呼叫端執行緒。
 
 ```csharp
 int[] values = await Task.WhenAll(tasks);
@@ -26,6 +29,6 @@ int[] values = await Task.WhenAll(tasks);
 
 若工作原本就提供非同步 I/O API，可直接取得那些 Task。與 [直接管理 Thread](Thread.Start與Join的執行順序.md) 相比，Task 已提供回傳值、完成及失敗狀態。
 
-## 原始紀錄
+## 歷史來源（GitHub · `b025bd8`）
 
-[Program.cs L15](../多工處理-使用%20Task%20類練習/多工處理-使用%20Task%20類練習/Program.cs#L15) · [Program.cs L37](../多工處理-使用%20Task%20類練習/多工處理-使用%20Task%20類練習/Program.cs#L37)
+[Program.cs L15](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L15) · [Program.cs L37](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L37)

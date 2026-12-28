@@ -29,8 +29,10 @@ internal static class TopLevelEntry
 | 十 | 4 + 6 | 0 | 1 |
 | 百 | 3 + 4 + 1 | 8 | 0 |
 
-原法從虛擬頭節點開始接結果，以 `left != null || right != null` 處理長度不同的兩列。離開迴圈後再補 carry，否則 `5 + 5` 會只剩 `0`。入口核對四例，包括連續進位，副本均通過。
+原法從虛擬頭節點開始接結果，以 `left != null || right != null` 處理長度不同的兩列。離開迴圈後再補 carry，否則 `5 + 5` 會只剩 `0`。原專案入口核對四例，包括連續進位，副本均通過。上方的精簡入口只示範宣告順序。
 
-## 原始紀錄
+手算或重寫時，可將空節點當成 0。每輪令 `sum = 左側數字 + 右側數字 + carry`，接到尾端的節點值為 `sum % 10`，更新 `carry = sum / 10`（整數除法），再將尚未走完的指標各往前移一格。
 
-[Memo.MD L3](../最上層陳述式必須在命名空間和型別宣告之前/Memo.MD#L3) · [Program.cs L1](../最上層陳述式必須在命名空間和型別宣告之前/Console/ConsoleApp1/Program.cs#L1) · [Program.cs L69](../最上層陳述式必須在命名空間和型別宣告之前/Console/ConsoleApp1/Program.cs#L69) · [Program.cs L98](../最上層陳述式必須在命名空間和型別宣告之前/Console/ConsoleApp1/Program.cs#L98)
+## 歷史來源（GitHub · `b025bd8`）
+
+[Memo.MD L3](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Memo.MD#L3) · [Program.cs L1](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Console/ConsoleApp1/Program.cs#L1) · [Program.cs L69](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Console/ConsoleApp1/Program.cs#L69) · [Program.cs L98](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Console/ConsoleApp1/Program.cs#L98)

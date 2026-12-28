@@ -226,217 +226,217 @@ LINQ 與手算最大、最小、平均的基礎比較，手算另做兩位捨入
 
 記下舊 Web Forms 頁面、按鈕對應的方法及外部系統是否仍須互通。先確認使用方，摘錄排除金鑰及原始資料，未確認前保留。
 
-- [TestEncrypt.aspx.cs:4](/Users/qiuzili/WorkMemo/Work_Memo/AES%E5%8A%A0%E5%AF%86%E7%AF%84%E4%BE%8B/TestEncrypt.aspx.cs#L4)
-- [TestEncrypt.aspx.cs:122](/Users/qiuzili/WorkMemo/Work_Memo/AES%E5%8A%A0%E5%AF%86%E7%AF%84%E4%BE%8B/TestEncrypt.aspx.cs#L122)
+- [TestEncrypt.aspx.cs:4](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/AES%E5%8A%A0%E5%AF%86%E7%AF%84%E4%BE%8B/TestEncrypt.aspx.cs#L4)
+- [TestEncrypt.aspx.cs:122](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/AES%E5%8A%A0%E5%AF%86%E7%AF%84%E4%BE%8B/TestEncrypt.aspx.cs#L122)
 
 ### #3　ASP.NET匯出excel跨行合併　·　無 csproj
 
 五行文字已包含關鍵的 mso-data-placement 設定。併入匯出筆記，留下 HTML 匯出到 Excel 時的同格換行需求、片段和來源網址。
 
-- [ASP.NET匯出excel跨行合併.txt:5](/Users/qiuzili/WorkMemo/Work_Memo/ASP.NET%E5%8C%AF%E5%87%BAexcel%E8%B7%A8%E8%A1%8C%E5%90%88%E4%BD%B5/ASP.NET%E5%8C%AF%E5%87%BAexcel%E8%B7%A8%E8%A1%8C%E5%90%88%E4%BD%B5.txt#L5)
+- [ASP.NET匯出excel跨行合併.txt:5](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/ASP.NET%E5%8C%AF%E5%87%BAexcel%E8%B7%A8%E8%A1%8C%E5%90%88%E4%BD%B5/ASP.NET%E5%8C%AF%E5%87%BAexcel%E8%B7%A8%E8%A1%8C%E5%90%88%E4%BD%B5.txt#L5)
 
 ### #6　Backtracking 回溯法　·　net10.0
 
 把 Combination Sum 併入 #5。記下遞迴傳 i 允許重用、從 start 消除排列重複、加入答案前複製路徑。與固定選 k 個不同。
 
-- [Backtracking 回溯法/Program.cs:116](/Users/qiuzili/WorkMemo/Work_Memo/Backtracking%20%E5%9B%9E%E6%BA%AF%E6%B3%95/Backtracking%20%E5%9B%9E%E6%BA%AF%E6%B3%95/Program.cs#L116)
-- [Backtracking 回溯法/Program.cs:142](/Users/qiuzili/WorkMemo/Work_Memo/Backtracking%20%E5%9B%9E%E6%BA%AF%E6%B3%95/Backtracking%20%E5%9B%9E%E6%BA%AF%E6%B3%95/Program.cs#L142)
+- [Backtracking 回溯法/Program.cs:116](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Backtracking%20%E5%9B%9E%E6%BA%AF%E6%B3%95/Backtracking%20%E5%9B%9E%E6%BA%AF%E6%B3%95/Program.cs#L116)
+- [Backtracking 回溯法/Program.cs:142](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Backtracking%20%E5%9B%9E%E6%BA%AF%E6%B3%95/Backtracking%20%E5%9B%9E%E6%BA%AF%E6%B3%95/Program.cs#L142)
 
 ### #8　C# OOP 多型　·　net10.0
 
 併入 #60。保留同一車種的 override 與 new、以父型別和子型別呼叫時的差別，這是其他車輛範例容易漏掉的重點。
 
-- [C# OOP 多型/Program.cs:56](/Users/qiuzili/WorkMemo/Work_Memo/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L56)
-- [C# OOP 多型/Program.cs:85](/Users/qiuzili/WorkMemo/Work_Memo/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L85)
-- [C# OOP 多型/Program.cs:128](/Users/qiuzili/WorkMemo/Work_Memo/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L128)
-- [C# OOP 多型/Program.cs:137](/Users/qiuzili/WorkMemo/Work_Memo/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L137)
+- [C# OOP 多型/Program.cs:56](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L56)
+- [C# OOP 多型/Program.cs:85](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L85)
+- [C# OOP 多型/Program.cs:128](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L128)
+- [C# OOP 多型/Program.cs:137](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L137)
 
 ### #12　DG互傳在觸發按鈕　·　.NET Framework 4.5
 
 記錄跨表單傳 Grid、按鈕欄判斷、量測文字及自繪底線。特別保留手調高度 +6、欄索引 6 的假設，與 #33 分列。
 
-- [DG互傳在觸發按鈕/Form1.cs:59](/Users/qiuzili/WorkMemo/Work_Memo/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form1.cs#L59)
-- [DG互傳在觸發按鈕/Form3.cs:113](/Users/qiuzili/WorkMemo/Work_Memo/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form3.cs#L113)
-- [DG互傳在觸發按鈕/Form3.cs:131](/Users/qiuzili/WorkMemo/Work_Memo/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form3.cs#L131)
+- [DG互傳在觸發按鈕/Form1.cs:59](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form1.cs#L59)
+- [DG互傳在觸發按鈕/Form3.cs:113](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form3.cs#L113)
+- [DG互傳在觸發按鈕/Form3.cs:131](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form3.cs#L131)
 
 ### #16　Dictionary存陣列資料輸出　·　net10.0
 
 將排序後字串當異位詞分組鍵，並將輸出正規化後比對。保留空字串與重複詞如何歸組，省下獨立主控台。
 
-- [Dictionary存陣列資料輸出/Program.cs:50](/Users/qiuzili/WorkMemo/Work_Memo/Dictionary%E5%AD%98%E9%99%A3%E5%88%97%E8%B3%87%E6%96%99%E8%BC%B8%E5%87%BA/Dictionary%E5%AD%98%E9%99%A3%E5%88%97%E8%B3%87%E6%96%99%E8%BC%B8%E5%87%BA/Program.cs#L50)
-- [Dictionary存陣列資料輸出/Program.cs:87](/Users/qiuzili/WorkMemo/Work_Memo/Dictionary%E5%AD%98%E9%99%A3%E5%88%97%E8%B3%87%E6%96%99%E8%BC%B8%E5%87%BA/Dictionary%E5%AD%98%E9%99%A3%E5%88%97%E8%B3%87%E6%96%99%E8%BC%B8%E5%87%BA/Program.cs#L87)
+- [Dictionary存陣列資料輸出/Program.cs:50](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Dictionary%E5%AD%98%E9%99%A3%E5%88%97%E8%B3%87%E6%96%99%E8%BC%B8%E5%87%BA/Dictionary%E5%AD%98%E9%99%A3%E5%88%97%E8%B3%87%E6%96%99%E8%BC%B8%E5%87%BA/Program.cs#L50)
+- [Dictionary存陣列資料輸出/Program.cs:87](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Dictionary%E5%AD%98%E9%99%A3%E5%88%97%E8%B3%87%E6%96%99%E8%BC%B8%E5%87%BA/Dictionary%E5%AD%98%E9%99%A3%E5%88%97%E8%B3%87%E6%96%99%E8%BC%B8%E5%87%BA/Program.cs#L87)
 
 ### #18　FlowLayoutPanelDemo　·　net6.0-windows
 
 記下 TopDown、WrapContents、自動捲動與每五個 CheckBox 呼叫 SetFlowBreak 的搭配，附動態掛接事件的時機。
 
-- [FlowLayoutPanelDemo/Form1.cs:15](/Users/qiuzili/WorkMemo/Work_Memo/FlowLayoutPanelDemo/FlowLayoutPanelDemo/Form1.cs#L15)
-- [FlowLayoutPanelDemo/Form1.cs:39](/Users/qiuzili/WorkMemo/Work_Memo/FlowLayoutPanelDemo/FlowLayoutPanelDemo/Form1.cs#L39)
+- [FlowLayoutPanelDemo/Form1.cs:15](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/FlowLayoutPanelDemo/FlowLayoutPanelDemo/Form1.cs#L15)
+- [FlowLayoutPanelDemo/Form1.cs:39](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/FlowLayoutPanelDemo/FlowLayoutPanelDemo/Form1.cs#L39)
 
 ### #20　Grid題目類型解法　·　net10.0
 
 摘錄島嶼題的四向 DFS、就地修改格子和測試前複製網格的理由。可與 #55、#98 組成矩陣題索引。
 
-- [Grid題目類型解法/Program.cs:63](/Users/qiuzili/WorkMemo/Work_Memo/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Program.cs#L63)
-- [Grid題目類型解法/Program.cs:116](/Users/qiuzili/WorkMemo/Work_Memo/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Program.cs#L116)
-- [Grid題目類型解法/Program.cs:147](/Users/qiuzili/WorkMemo/Work_Memo/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Program.cs#L147)
+- [Grid題目類型解法/Program.cs:63](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Program.cs#L63)
+- [Grid題目類型解法/Program.cs:116](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Program.cs#L116)
+- [Grid題目類型解法/Program.cs:147](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Grid%E9%A1%8C%E7%9B%AE%E9%A1%9E%E5%9E%8B%E8%A7%A3%E6%B3%95/Program.cs#L147)
 
 ### #22　Json_reader　·　net10.0
 
 以匿名結構記下頂層 status、data 陣列和每筆 keyword、rules、sid 的型別。連續 Replace 會改變欄位內容，保留為踩坑案例，勿照搬原始樣本。
 
-- [Json_reader/Program.cs:16](/Users/qiuzili/WorkMemo/Work_Memo/Json_reader/Json_reader/Program.cs#L16)
-- [Json_reader/Program.cs:30](/Users/qiuzili/WorkMemo/Work_Memo/Json_reader/Json_reader/Program.cs#L30)
-- [Json_reader/Program.cs:43](/Users/qiuzili/WorkMemo/Work_Memo/Json_reader/Json_reader/Program.cs#L43)
+- [Json_reader/Program.cs:16](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Json_reader/Json_reader/Program.cs#L16)
+- [Json_reader/Program.cs:30](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Json_reader/Json_reader/Program.cs#L30)
+- [Json_reader/Program.cs:43](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Json_reader/Json_reader/Program.cs#L43)
 
 ### #25　Maximum even sum　·　net10.0
 
 保留選 K 個數湊最大偶數和的奇偶分組、奇數 K 先取偶數、成對比較規則。註明餘數等於 1 的判斷不涵蓋負奇數。
 
-- [Maximum even sum/Program.cs:14](/Users/qiuzili/WorkMemo/Work_Memo/Maximum%20even%20sum/Maximum%20even%20sum/Program.cs#L14)
-- [Maximum even sum/Program.cs:74](/Users/qiuzili/WorkMemo/Work_Memo/Maximum%20even%20sum/Maximum%20even%20sum/Program.cs#L74)
+- [Maximum even sum/Program.cs:14](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Maximum%20even%20sum/Maximum%20even%20sum/Program.cs#L14)
+- [Maximum even sum/Program.cs:74](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Maximum%20even%20sum/Maximum%20even%20sum/Program.cs#L74)
 
 ### #31　Tuple方法介紹　·　net10.0
 
 保留整數轉羅馬數字的有序 tuple 對照表、減法記號及貪心取值順序，作為表格驅動的短例。
 
-- [Tuple方法介紹/Program.cs:110](/Users/qiuzili/WorkMemo/Work_Memo/Tuple%E6%96%B9%E6%B3%95%E4%BB%8B%E7%B4%B9/Tuple%E6%96%B9%E6%B3%95%E4%BB%8B%E7%B4%B9/Program.cs#L110)
+- [Tuple方法介紹/Program.cs:110](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/Tuple%E6%96%B9%E6%B3%95%E4%BB%8B%E7%B4%B9/Tuple%E6%96%B9%E6%B3%95%E4%BB%8B%E7%B4%B9/Program.cs#L110)
 
 ### #33　WinFormsApp1-測試dg按鈕　·　net8.0-windows
 
 摘錄對話框回填次序，理由優先、其次資料、最後 no-data。記下另建 Form1 寫靜態欄位可能殘留前次結果，以及 30 字提示。
 
-- [WinFormsApp1-測試dg按鈕/Form1.cs:17](/Users/qiuzili/WorkMemo/Work_Memo/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form1.cs#L17)
-- [WinFormsApp1-測試dg按鈕/Form1.cs:113](/Users/qiuzili/WorkMemo/Work_Memo/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form1.cs#L113)
-- [WinFormsApp1-測試dg按鈕/Form2.cs:84](/Users/qiuzili/WorkMemo/Work_Memo/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form2.cs#L84)
+- [WinFormsApp1-測試dg按鈕/Form1.cs:17](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form1.cs#L17)
+- [WinFormsApp1-測試dg按鈕/Form1.cs:113](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form1.cs#L113)
+- [WinFormsApp1-測試dg按鈕/Form2.cs:84](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form2.cs#L84)
 
 ### #36　___隨手筆記　·　無 csproj
 
 兩篇多工比較可合併為選用時機短表。把第 39 與 46 題的差別併入 #5，註明避免不同順序重複的關鍵是起始索引。
 
-- [回溯法.md:29](/Users/qiuzili/WorkMemo/Work_Memo/___%E9%9A%A8%E6%89%8B%E7%AD%86%E8%A8%98/%E5%9B%9E%E6%BA%AF%E6%B3%95.md#L29)
-- [C# 多工處理與平行處理的差異2.md:42](/Users/qiuzili/WorkMemo/Work_Memo/___%E9%9A%A8%E6%89%8B%E7%AD%86%E8%A8%98/C%23%20%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86%E8%88%87%E5%B9%B3%E8%A1%8C%E8%99%95%E7%90%86%E7%9A%84%E5%B7%AE%E7%95%B02.md#L42)
+- [回溯法.md:29](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/___%E9%9A%A8%E6%89%8B%E7%AD%86%E8%A8%98/%E5%9B%9E%E6%BA%AF%E6%B3%95.md#L29)
+- [C# 多工處理與平行處理的差異2.md:42](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/___%E9%9A%A8%E6%89%8B%E7%AD%86%E8%A8%98/C%23%20%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86%E8%88%87%E5%B9%B3%E8%A1%8C%E8%99%95%E7%90%86%E7%9A%84%E5%B7%AE%E7%95%B02.md#L42)
 
 ### #38　catch使用差異　·　無 csproj
 
 原檔已是 Markdown。若仍維護舊系統，併入相容性筆記，保留 ThreadAbortException 的再拋出情境和舊框架背景。
 
-- [c# catch.MD:10](/Users/qiuzili/WorkMemo/Work_Memo/catch%E4%BD%BF%E7%94%A8%E5%B7%AE%E7%95%B0/c%23%20catch.MD#L10)
-- [c# catch.MD:16](/Users/qiuzili/WorkMemo/Work_Memo/catch%E4%BD%BF%E7%94%A8%E5%B7%AE%E7%95%B0/c%23%20catch.MD#L16)
+- [c# catch.MD:10](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/catch%E4%BD%BF%E7%94%A8%E5%B7%AE%E7%95%B0/c%23%20catch.MD#L10)
+- [c# catch.MD:16](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/catch%E4%BD%BF%E7%94%A8%E5%B7%AE%E7%95%B0/c%23%20catch.MD#L16)
 
 ### #44　list內含二維陣列輸出範例　·　net10.0
 
 摘下第 k 小分數的配對範圍、用交叉乘積比較與 k 減一。註明乘積範圍和列舉全部配對的成本。
 
-- [list內含二維陣列輸出範例/Program.cs:67](/Users/qiuzili/WorkMemo/Work_Memo/list%E5%85%A7%E5%90%AB%E4%BA%8C%E7%B6%AD%E9%99%A3%E5%88%97%E8%BC%B8%E5%87%BA%E7%AF%84%E4%BE%8B/list%E5%85%A7%E5%90%AB%E4%BA%8C%E7%B6%AD%E9%99%A3%E5%88%97%E8%BC%B8%E5%87%BA%E7%AF%84%E4%BE%8B/Program.cs#L67)
+- [list內含二維陣列輸出範例/Program.cs:67](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/list%E5%85%A7%E5%90%AB%E4%BA%8C%E7%B6%AD%E9%99%A3%E5%88%97%E8%BC%B8%E5%87%BA%E7%AF%84%E4%BE%8B/list%E5%85%A7%E5%90%AB%E4%BA%8C%E7%B6%AD%E9%99%A3%E5%88%97%E8%BC%B8%E5%87%BA%E7%AF%84%E4%BE%8B/Program.cs#L67)
 
 ### #45　list排序　·　net10.0
 
 併入 #4 的比較器案例。保留出現次數升冪、同頻時數值降冪及重複項不移除的規則。
 
-- [list排序/Program.cs:74](/Users/qiuzili/WorkMemo/Work_Memo/list%E6%8E%92%E5%BA%8F/list%E6%8E%92%E5%BA%8F/Program.cs#L74)
+- [list排序/Program.cs:74](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/list%E6%8E%92%E5%BA%8F/list%E6%8E%92%E5%BA%8F/Program.cs#L74)
 
 ### #57　優化遞迴方式　·　net10.0
 
 保留爬樓梯的遞迴式、兩個初始值與滾動更新順序，附 #17 的整數範圍提醒。兩種方法用短片段即可對照。
 
-- [優化遞迴方式/Program.cs:32](/Users/qiuzili/WorkMemo/Work_Memo/%E5%84%AA%E5%8C%96%E9%81%9E%E8%BF%B4%E6%96%B9%E5%BC%8F/%E5%84%AA%E5%8C%96%E9%81%9E%E8%BF%B4%E6%96%B9%E5%BC%8F/Program.cs#L32)
-- [優化遞迴方式/Program.cs:50](/Users/qiuzili/WorkMemo/Work_Memo/%E5%84%AA%E5%8C%96%E9%81%9E%E8%BF%B4%E6%96%B9%E5%BC%8F/%E5%84%AA%E5%8C%96%E9%81%9E%E8%BF%B4%E6%96%B9%E5%BC%8F/Program.cs#L50)
+- [優化遞迴方式/Program.cs:32](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%84%AA%E5%8C%96%E9%81%9E%E8%BF%B4%E6%96%B9%E5%BC%8F/%E5%84%AA%E5%8C%96%E9%81%9E%E8%BF%B4%E6%96%B9%E5%BC%8F/Program.cs#L32)
+- [優化遞迴方式/Program.cs:50](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%84%AA%E5%8C%96%E9%81%9E%E8%BF%B4%E6%96%B9%E5%BC%8F/%E5%84%AA%E5%8C%96%E9%81%9E%E8%BF%B4%E6%96%B9%E5%BC%8F/Program.cs#L50)
 
 ### #58　前綴和 Prefix Sum　·　net10.0
 
 併入 #47。保留固定長度最大平均的首窗、後續相減與寫回原陣列的副作用，並與 #82 的滑動更新對照。
 
-- [前綴和 Prefix Sum/Program.cs:44](/Users/qiuzili/WorkMemo/Work_Memo/%E5%89%8D%E7%B6%B4%E5%92%8C%20Prefix%20Sum/%E5%89%8D%E7%B6%B4%E5%92%8C%20Prefix%20Sum/Program.cs#L44)
-- [前綴和 Prefix Sum/Program.cs:68](/Users/qiuzili/WorkMemo/Work_Memo/%E5%89%8D%E7%B6%B4%E5%92%8C%20Prefix%20Sum/%E5%89%8D%E7%B6%B4%E5%92%8C%20Prefix%20Sum/Program.cs#L68)
+- [前綴和 Prefix Sum/Program.cs:44](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%89%8D%E7%B6%B4%E5%92%8C%20Prefix%20Sum/%E5%89%8D%E7%B6%B4%E5%92%8C%20Prefix%20Sum/Program.cs#L44)
+- [前綴和 Prefix Sum/Program.cs:68](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%89%8D%E7%B6%B4%E5%92%8C%20Prefix%20Sum/%E5%89%8D%E7%B6%B4%E5%92%8C%20Prefix%20Sum/Program.cs#L68)
 
 ### #66　多工處理-使用 Parallel 類練習　·　net10.0
 
 併入並行處理筆記。留下 ForEach 由值換算唯一寫入位置的前提，對照 #73 的直接索引。
 
-- [多工處理-使用 Parallel 類練習/Program.cs:15](/Users/qiuzili/WorkMemo/Work_Memo/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Parallel%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Parallel%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L15)
+- [多工處理-使用 Parallel 類練習/Program.cs:15](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Parallel%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Parallel%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L15)
 
 ### #67　多工處理-使用 Task 類練習　·　net10.0
 
 留下 Task.Run、WaitAll、按原陣列順序取結果的範例，與 #70 的非同步等待對照。#74 的計算公式可省。
 
-- [多工處理-使用 Task 類練習/Program.cs:15](/Users/qiuzili/WorkMemo/Work_Memo/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L15)
-- [多工處理-使用 Task 類練習/Program.cs:37](/Users/qiuzili/WorkMemo/Work_Memo/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L37)
+- [多工處理-使用 Task 類練習/Program.cs:15](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L15)
+- [多工處理-使用 Task 類練習/Program.cs:37](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Task%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L37)
 
 ### #68　多工處理-使用 Thread 類練習　·　net10.0
 
 保留 Start 後才逐一 Join、每條執行緒寫不同結果槽的順序，與 #69 的完成通知比較。
 
-- [多工處理-使用 Thread 類練習/Program.cs:15](/Users/qiuzili/WorkMemo/Work_Memo/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Thread%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Thread%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L15)
-- [多工處理-使用 Thread 類練習/Program.cs:43](/Users/qiuzili/WorkMemo/Work_Memo/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Thread%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Thread%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L43)
+- [多工處理-使用 Thread 類練習/Program.cs:15](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Thread%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Thread%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L15)
+- [多工處理-使用 Thread 類練習/Program.cs:43](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Thread%20%E9%A1%9E%E7%B7%B4%E7%BF%92/%E5%A4%9A%E5%B7%A5%E8%99%95%E7%90%86-%E4%BD%BF%E7%94%A8%20Thread%20%E9%A1%9E%E7%B7%B4%E7%BF%92/Program.cs#L43)
 
 ### #76　拓扑排序　·　net10.0
 
 把課程先修關係併入 #77。保留邊從先修指向後修、三狀態偵測環、只需布林答案的差別。
 
-- [拓扑排序/Program.cs:142](/Users/qiuzili/WorkMemo/Work_Memo/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/Program.cs#L142)
-- [拓扑排序/Program.cs:160](/Users/qiuzili/WorkMemo/Work_Memo/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/Program.cs#L160)
-- [拓扑排序/Program.cs:183](/Users/qiuzili/WorkMemo/Work_Memo/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/Program.cs#L183)
+- [拓扑排序/Program.cs:142](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/Program.cs#L142)
+- [拓扑排序/Program.cs:160](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/Program.cs#L160)
+- [拓扑排序/Program.cs:183](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F/Program.cs#L183)
 
 ### #80　替換空格　·　net10.0
 
 留下逐字組裝與預算長度後逆向填入 %20 的差別、連續空格案例。題目描述已有比較，可直接整理該段。
 
-- [替換空格/Program.cs:87](/Users/qiuzili/WorkMemo/Work_Memo/%E6%9B%BF%E6%8F%9B%E7%A9%BA%E6%A0%BC/%E6%9B%BF%E6%8F%9B%E7%A9%BA%E6%A0%BC/Program.cs#L87)
-- [替換空格/Program.cs:134](/Users/qiuzili/WorkMemo/Work_Memo/%E6%9B%BF%E6%8F%9B%E7%A9%BA%E6%A0%BC/%E6%9B%BF%E6%8F%9B%E7%A9%BA%E6%A0%BC/Program.cs#L134)
+- [替換空格/Program.cs:87](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9B%BF%E6%8F%9B%E7%A9%BA%E6%A0%BC/%E6%9B%BF%E6%8F%9B%E7%A9%BA%E6%A0%BC/Program.cs#L87)
+- [替換空格/Program.cs:134](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9B%BF%E6%8F%9B%E7%A9%BA%E6%A0%BC/%E6%9B%BF%E6%8F%9B%E7%A9%BA%E6%A0%BC/Program.cs#L134)
 
 ### #81　最上層陳述式必須在命名空間和型別宣告之前　·　net10.0
 
 保留編譯錯誤、頂層入口與型別宣告的正確位置，以及鏈結串列加法如何分離入口。沿用 Memo 並附進位例。
 
-- [Console/ConsoleApp1/Program.cs:1](/Users/qiuzili/WorkMemo/Work_Memo/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Console/ConsoleApp1/Program.cs#L1)
-- [Console/ConsoleApp1/Program.cs:69](/Users/qiuzili/WorkMemo/Work_Memo/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Console/ConsoleApp1/Program.cs#L69)
-- [Memo.MD:3](/Users/qiuzili/WorkMemo/Work_Memo/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Memo.MD#L3)
+- [Console/ConsoleApp1/Program.cs:1](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Console/ConsoleApp1/Program.cs#L1)
+- [Console/ConsoleApp1/Program.cs:69](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Console/ConsoleApp1/Program.cs#L69)
+- [Memo.MD:3](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E6%9C%80%E4%B8%8A%E5%B1%A4%E9%99%B3%E8%BF%B0%E5%BC%8F%E5%BF%85%E9%A0%88%E5%9C%A8%E5%91%BD%E5%90%8D%E7%A9%BA%E9%96%93%E5%92%8C%E5%9E%8B%E5%88%A5%E5%AE%A3%E5%91%8A%E4%B9%8B%E5%89%8D/Memo.MD#L3)
 
 ### #83　白箱應對　·　無 csproj
 
 原檔已是 Markdown。併入工作排查筆記，保留報告分類、搜尋關鍵字和 HTML／URL 編碼的使用位置。沒有完整修復紀錄，不作驗收結論。
 
-- [白箱調整.MD:1](/Users/qiuzili/WorkMemo/Work_Memo/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L1)
-- [白箱調整.MD:16](/Users/qiuzili/WorkMemo/Work_Memo/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L16)
-- [白箱調整.MD:46](/Users/qiuzili/WorkMemo/Work_Memo/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L46)
+- [白箱調整.MD:1](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L1)
+- [白箱調整.MD:16](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L16)
+- [白箱調整.MD:46](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L46)
 
 ### #84　西元年轉民國年　·　net10.0
 
 留下西元減 1911、月日補零及分隔字元。第 47 行檢查雙引號卻以單引號切割，應把此例列為待釐清的格式。
 
-- [西元年轉民國年/Program.cs:30](/Users/qiuzili/WorkMemo/Work_Memo/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/Program.cs#L30)
-- [西元年轉民國年/Program.cs:47](/Users/qiuzili/WorkMemo/Work_Memo/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/Program.cs#L47)
-- [西元年轉民國年/Program.cs:66](/Users/qiuzili/WorkMemo/Work_Memo/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/Program.cs#L66)
+- [西元年轉民國年/Program.cs:30](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/Program.cs#L30)
+- [西元年轉民國年/Program.cs:47](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/Program.cs#L47)
+- [西元年轉民國年/Program.cs:66](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/%E8%A5%BF%E5%85%83%E5%B9%B4%E8%BD%89%E6%B0%91%E5%9C%8B%E5%B9%B4/Program.cs#L66)
 
 ### #85　計數排序　·　net10.0
 
 保留累積位置與反向放置以維持穩定的原因。附文有最小值偏移，實作直接拿數值當索引，摘清楚非空與非負限制。
 
-- [計數排序/Program.cs:44](/Users/qiuzili/WorkMemo/Work_Memo/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/Program.cs#L44)
-- [計數排序/Program.cs:84](/Users/qiuzili/WorkMemo/Work_Memo/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/Program.cs#L84)
-- [count sort.txt:12](/Users/qiuzili/WorkMemo/Work_Memo/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/count%20sort.txt#L12)
+- [計數排序/Program.cs:44](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/Program.cs#L44)
+- [計數排序/Program.cs:84](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/Program.cs#L84)
+- [count sort.txt:12](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%A8%88%E6%95%B8%E6%8E%92%E5%BA%8F/count%20sort.txt#L12)
 
 ### #87　資料隱碼中間三位　·　net10.0
 
 將一般長度、11 字元保留前五後三、超過 13 另算及遮蔽長度不足的退路整理成規則表。長字串不一定只遮三位。
 
-- [資料隱碼中間三位/Program.cs:26](/Users/qiuzili/WorkMemo/Work_Memo/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/Program.cs#L26)
-- [資料隱碼中間三位/Program.cs:30](/Users/qiuzili/WorkMemo/Work_Memo/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/Program.cs#L30)
-- [資料隱碼中間三位/Program.cs:78](/Users/qiuzili/WorkMemo/Work_Memo/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/Program.cs#L78)
+- [資料隱碼中間三位/Program.cs:26](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/Program.cs#L26)
+- [資料隱碼中間三位/Program.cs:30](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/Program.cs#L30)
+- [資料隱碼中間三位/Program.cs:78](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/%E8%B3%87%E6%96%99%E9%9A%B1%E7%A2%BC%E4%B8%AD%E9%96%93%E4%B8%89%E4%BD%8D/Program.cs#L78)
 
 ### #88　身分證隱碼　·　net10.0
 
 併入 #87 的規則表。保留前四、遮三、取第八至十碼。短於十碼原樣輸出，超長則截斷，兩者都要註記為待確認行為。
 
-- [身分證隱碼/Program.cs:26](/Users/qiuzili/WorkMemo/Work_Memo/%E8%BA%AB%E5%88%86%E8%AD%89%E9%9A%B1%E7%A2%BC/%E8%BA%AB%E5%88%86%E8%AD%89%E9%9A%B1%E7%A2%BC/Program.cs#L26)
+- [身分證隱碼/Program.cs:26](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E8%BA%AB%E5%88%86%E8%AD%89%E9%9A%B1%E7%A2%BC/%E8%BA%AB%E5%88%86%E8%AD%89%E9%9A%B1%E7%A2%BC/Program.cs#L26)
 
 ### #96　隱碼-保留前六個字　·　net10.0
 
 併入 #87 的規則表。地址超過六字保留前六，其餘等長補星，短地址原樣輸出。只留虛構範例。
 
-- [隱碼-保留前六個字/Program.cs:23](/Users/qiuzili/WorkMemo/Work_Memo/%E9%9A%B1%E7%A2%BC-%E4%BF%9D%E7%95%99%E5%89%8D%E5%85%AD%E5%80%8B%E5%AD%97/%E9%9A%B1%E7%A2%BC-%E4%BF%9D%E7%95%99%E5%89%8D%E5%85%AD%E5%80%8B%E5%AD%97/Program.cs#L23)
-- [隱碼-保留前六個字/Program.cs:33](/Users/qiuzili/WorkMemo/Work_Memo/%E9%9A%B1%E7%A2%BC-%E4%BF%9D%E7%95%99%E5%89%8D%E5%85%AD%E5%80%8B%E5%AD%97/%E9%9A%B1%E7%A2%BC-%E4%BF%9D%E7%95%99%E5%89%8D%E5%85%AD%E5%80%8B%E5%AD%97/Program.cs#L33)
+- [隱碼-保留前六個字/Program.cs:23](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E9%9A%B1%E7%A2%BC-%E4%BF%9D%E7%95%99%E5%89%8D%E5%85%AD%E5%80%8B%E5%AD%97/%E9%9A%B1%E7%A2%BC-%E4%BF%9D%E7%95%99%E5%89%8D%E5%85%AD%E5%80%8B%E5%AD%97/Program.cs#L23)
+- [隱碼-保留前六個字/Program.cs:33](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E9%9A%B1%E7%A2%BC-%E4%BF%9D%E7%95%99%E5%89%8D%E5%85%AD%E5%80%8B%E5%AD%97/%E9%9A%B1%E7%A2%BC-%E4%BF%9D%E7%95%99%E5%89%8D%E5%85%AD%E5%80%8B%E5%AD%97/Program.cs#L33)
 
 ## 保留完整專案
 

@@ -10,6 +10,8 @@
 2. 子表單逐列複製前五格的值，另補用途與操作文字。這是一份快照，沒有自動雙向繫結。對話框返回後，原流程還會關閉 Form1。
 3. Form2 只檢查 `btnuse` 和非負列索引。Form3 這段欄位判斷已被註解，執行中的 `CellContentClick` 只檢查列索引。所以點其他有內容的欄位也可能跳出訊息。
 
+以下是事件處理片段。`grid` 是顯示資料的 DataGridView，`e` 是事件傳入的 DataGridViewCellEventArgs。
+
 ```csharp
 // 建議放在 CellContentClick 開頭，先排除表頭和其他欄位
 if (e.RowIndex < 0 || e.ColumnIndex < 0) return;
@@ -25,6 +27,6 @@ if (grid.Rows[e.RowIndex].IsNewRow) return;
 
 回傳編輯結果另見 [對話框如何回填同一列](WinForms-對話框回填與靜態欄位殘值.md)。
 
-## 原始紀錄
+## 歷史來源（GitHub · `b025bd8`）
 
-[Form1.cs L59](../DG互傳在觸發按鈕/DG互傳在觸發按鈕/Form1.cs#L59) · [Form2.cs L54](../DG互傳在觸發按鈕/DG互傳在觸發按鈕/Form2.cs#L54) · [Form3.cs L39](../DG互傳在觸發按鈕/DG互傳在觸發按鈕/Form3.cs#L39) · [Form3.cs L113](../DG互傳在觸發按鈕/DG互傳在觸發按鈕/Form3.cs#L113) · [Form3.Designer.cs L39](../DG互傳在觸發按鈕/DG互傳在觸發按鈕/Form3.Designer.cs#L39)
+[Form1.cs L59](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form1.cs#L59) · [Form2.cs L54](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form2.cs#L54) · [Form3.cs L39](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form3.cs#L39) · [Form3.cs L113](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form3.cs#L113) · [Form3.Designer.cs L39](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/DG%E4%BA%92%E5%82%B3%E5%9C%A8%E8%A7%B8%E7%99%BC%E6%8C%89%E9%88%95/Form3.Designer.cs#L39)

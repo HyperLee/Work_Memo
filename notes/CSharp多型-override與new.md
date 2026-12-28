@@ -20,10 +20,24 @@ c.Speed = 100;
 c.Accelerate(250);      // virtual + override，依物件型別選實作
 c.Turbo();              // 依變數宣告型別選到 Car.Turbo
 ((Honda)c).Turbo();     // 改用 Honda 型別存取
+Console.WriteLine(c.Speed); // 260
+
+class Car
+{
+    public int Speed { get; set; }
+    public virtual void Accelerate(int delta) => Speed = Math.Min(200, Speed + delta);
+    public void Turbo() { }
+}
+
+class Honda : Car
+{
+    public override void Accelerate(int delta) => Speed = Math.Min(230, Speed + delta);
+    public new void Turbo() => Speed += 30;
+}
 ```
 
 若規格要求所有車都能透過 `Car` 介面啟用各自的加速功能，基底方法須允許覆寫，衍生類別再 `override`。若 230 是整台車不可超過的上限，只在 Accelerate 裡限制速度還不夠，Turbo 與公開 setter 同樣能改變速度。
 
-## 原始紀錄
+## 歷史來源（GitHub · `b025bd8`）
 
-[Program.cs L56](../C%23%20OOP%20多型/C%23%20OOP%20多型/Program.cs#L56) · [Program.cs L85](../C%23%20OOP%20多型/C%23%20OOP%20多型/Program.cs#L85) · [Program.cs L108](../C%23%20OOP%20多型/C%23%20OOP%20多型/Program.cs#L108) · [Program.cs L128](../C%23%20OOP%20多型/C%23%20OOP%20多型/Program.cs#L128) · [Program.cs L137](../C%23%20OOP%20多型/C%23%20OOP%20多型/Program.cs#L137)
+[Program.cs L56](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L56) · [Program.cs L85](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L85) · [Program.cs L108](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L108) · [Program.cs L128](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L128) · [Program.cs L137](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/C%23%20OOP%20%E5%A4%9A%E5%9E%8B/Program.cs#L137)

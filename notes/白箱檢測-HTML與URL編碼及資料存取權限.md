@@ -20,6 +20,6 @@
 
 參考 [OWASP 輸出編碼指引](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) 與 [授權檢查指引](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)。
 
-## 原始紀錄
+## 歷史來源（GitHub · `b025bd8`）
 
-[白箱調整.MD L1](../白箱應對/白箱調整.MD#L1) · [白箱調整.MD L16](../白箱應對/白箱調整.MD#L16) · [白箱調整.MD L46](../白箱應對/白箱調整.MD#L46)
+[白箱調整.MD L1](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L1) · [白箱調整.MD L16](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L16) · [白箱調整.MD L46](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/%E7%99%BD%E7%AE%B1%E6%87%89%E5%B0%8D/%E7%99%BD%E7%AE%B1%E8%AA%BF%E6%95%B4.MD#L46)

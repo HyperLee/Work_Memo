@@ -18,9 +18,12 @@ Form2 雖按 ID 算出 a～e，最後傳回的卻是隨機大寫字母和輸入�
 
 ## 建議讓同一個對話框交回結果
 
+以下是主表單的事件片段。假設已確認點到有效資料列的 `Change` 欄，`grid` 是主表格，`e.RowIndex` 是點選列號。
+
 ```csharp
 // 假設 Form2 公開 Reason、Data，送出時才設定 DialogResult.OK
 var row = grid.Rows[e.RowIndex];
+string id = row.Cells[4].Value?.ToString()?.Trim() ?? "";
 using var dialog = new Form2(id);
 if (dialog.ShowDialog(this) != DialogResult.OK) return;
 string reason = dialog.Reason?.Trim() ?? "";
@@ -30,6 +33,6 @@ row.Cells["edit"].Value = reason != "" ? reason : data != "" ? data : "no-data";
 
 把取消定義成「不改動原值」。若開窗期間資料會重新繫結，請用穩定 ID 重新找列，避免依賴舊的列位置。另見 [Grid 點擊範圍](WinForms-DataGridView跨表單顯示與手繪底線.md)。
 
-## 原始紀錄
+## 歷史來源（GitHub · `b025bd8`）
 
-[Form1.cs L17](../WinFormsApp1-測試dg按鈕/WinFormsApp1-測試dg按鈕/Form1.cs#L17) · [Form1.cs L92](../WinFormsApp1-測試dg按鈕/WinFormsApp1-測試dg按鈕/Form1.cs#L92) · [Form2.cs L52](../WinFormsApp1-測試dg按鈕/WinFormsApp1-測試dg按鈕/Form2.cs#L52) · [Form2.Designer.cs L58](../WinFormsApp1-測試dg按鈕/WinFormsApp1-測試dg按鈕/Form2.Designer.cs#L58)
+[Form1.cs L17](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form1.cs#L17) · [Form1.cs L92](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form1.cs#L92) · [Form2.cs L52](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form2.cs#L52) · [Form2.Designer.cs L58](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/WinFormsApp1-%E6%B8%AC%E8%A9%A6dg%E6%8C%89%E9%88%95/Form2.Designer.cs#L58)

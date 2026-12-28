@@ -24,6 +24,6 @@
 
 [原筆記所附文章](https://blog.csdn.net/aocheng1859/article/details/101412233)
 
-## 原始紀錄
+## 歷史來源（GitHub · `b025bd8`）
 
-[ASP.NET匯出excel跨行合併.txt L5](../ASP.NET匯出excel跨行合併/ASP.NET匯出excel跨行合併.txt#L5)
+[ASP.NET匯出excel跨行合併.txt L5](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/ASP.NET%E5%8C%AF%E5%87%BAexcel%E8%B7%A8%E8%A1%8C%E5%90%88%E4%BD%B5/ASP.NET%E5%8C%AF%E5%87%BAexcel%E8%B7%A8%E8%A1%8C%E5%90%88%E4%BD%B5.txt#L5)

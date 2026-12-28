@@ -15,10 +15,26 @@
 .NET Core 與 .NET 5 以後，呼叫 `Thread.Abort()` 會擲出 `PlatformNotSupportedException`。若只是要取消處理，讓呼叫端發出訊號，工作在一筆資料的邊界檢查它。
 
 ```csharp
-foreach (var row in rows)
+using var source = new CancellationTokenSource();
+var cancellationToken = source.Token;
+int[] rows = { 1, 2, 3 };
+void Process(int row)
 {
-    cancellationToken.ThrowIfCancellationRequested();
-    Process(row);
+    Console.WriteLine(row);
+    if (row == 1) source.Cancel(); // 模擬第一筆結束後收到取消要求
+}
+
+try
+{
+    foreach (var row in rows)
+    {
+        cancellationToken.ThrowIfCancellationRequested();
+        Process(row);
+    }
+}
+catch (OperationCanceledException ex) when (ex.CancellationToken == cancellationToken)
+{
+    Console.WriteLine("已取消");
 }
 ```
 
@@ -26,6 +42,6 @@ foreach (var row in rows)
 
 參考 [Microsoft 對 Thread.Abort 的相容性說明](https://learn.microsoft.com/en-us/dotnet/core/compatibility/core-libraries/5.0/thread-abort-obsolete)。
 
-## 原始紀錄
+## 歷史來源（GitHub · `b025bd8`）
 
-[c# catch.MD L10](../catch使用差異/c%23%20catch.MD#L10) · [c# catch.MD L27](../catch使用差異/c%23%20catch.MD#L27) · [c# catch.MD L56](../catch使用差異/c%23%20catch.MD#L56)
+[c# catch.MD L10](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/catch%E4%BD%BF%E7%94%A8%E5%B7%AE%E7%95%B0/c%23%20catch.MD#L10) · [c# catch.MD L27](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/catch%E4%BD%BF%E7%94%A8%E5%B7%AE%E7%95%B0/c%23%20catch.MD#L27) · [c# catch.MD L56](https://github.com/HyperLee/Work_Memo/blob/b025bd872d641ab29baaa2b56899671f02c0260e/catch%E4%BD%BF%E7%94%A8%E5%B7%AE%E7%95%B0/c%23%20catch.MD#L56)
